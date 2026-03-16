@@ -9,7 +9,6 @@ public class BinarySearch {
         while (left <= right) {
             int mid = (left + right) / 2;
             count++;
-            // System.out.println(target + " ?? " + arr[mid]);
             if (arr[mid] == target) {
                 return new int[]{mid, count};
             } else if (arr[mid] < target) {

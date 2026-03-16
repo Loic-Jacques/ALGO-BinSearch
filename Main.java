@@ -1,5 +1,6 @@
 package BinarySearch;
 
+import java.util.Arrays;
 import java.util.Scanner;
 
 public class Main {
@@ -8,20 +9,10 @@ public class Main {
 
         System.out.println("\nKeys to add :");
         int keys = scan.nextInt();
-        // System.out.println("Keys [" + keys + "] :");
         
         TableFiller tableFiller = new TableFiller();
         int[] table = tableFiller.fillTable(keys);
-
-        for (int i = 0; i < keys; i++) {
-            for (int j = i + 1; j < keys; j++) {
-                if (table[i] > table[j]) {
-                    int temp = table[i];
-                    table[i] = table[j];
-                    table[j] = temp;
-                }
-            }
-        }
+        Arrays.sort(table);
         
         // for (int i = 0; i < keys; i++) {
         //     System.out.print(table[i] + " ");
